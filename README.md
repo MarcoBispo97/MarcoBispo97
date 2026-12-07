@@ -1,74 +1,100 @@
+<div align="center">
 
-# 🧑‍💻 Marco Bispo — Global Data Scientist & ML Engineer
+# Marco Bispo
 
-✨ *Turning data into intelligent solutions.*  
-I build machine learning pipelines, intelligent automations, and statistical models that power global-scale solutions.
+### Global Data Scientist & ML Engineer
 
-<div> 
-    <a href="https://www.linkedin.com/in/marco-bispo-b66274150" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-    <a href="https://instagram.com/marco_bispo" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:marcobispo97@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://api.whatsapp.com/send?phone=5512988881997&text=Hi%2C%20I%27m%20glad%20you%20called%20me%20on%20github%2C%20what%20can%20I%20help%3F" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank"></a> 
+I build machine learning pipelines, intelligent automations and statistical models, from exploratory analysis to production.
 
----
+<a href="https://www.linkedin.com/in/marco-bispo-b66274150"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge"></a>
+<a href="mailto:marcobispo97@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://api.whatsapp.com/send?phone=5512988881997&text=Hi%20Marco%2C%20I%20found%20you%20on%20GitHub!"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
+<a href="https://instagram.com/marco_bispo"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
 
-## 🚀 About Me
+</div>
 
-👨‍💻 Global Data Scientist & ML Engineer  
-✈️ Embraer — machine learning, pipelines, integrations, and global analytics  
-🍺 AB InBev — affinity/propensity models, CI/CD, Databricks, Azure DevOps  
-📊 Focus on statistical modeling, MLOps, EDA, and geospatial analytics  
-🐍 Python enthusiast passionate about clean code and automation  
-🌎 Experience working with global teams and agile methodologies  
-📐 Strong background in Electrical Engineering + Mathematics  
+## About me
 
----
+- ✈️ **Embraer**: machine learning, pipelines, integrations and global analytics
+- 🍺 **AB InBev**: affinity and propensity models, CI/CD, Databricks, Azure DevOps
+- 📐 Background in **Electrical Engineering and Mathematics**
+- 🌎 Used to working with global teams and agile methodologies
+- 🗺️ Also worked on geospatial and time series analysis for agribusiness, Python automation (RPA) and Industry 4.0 analytics
 
-## 🛠️ Tech Stack
+## Featured projects
 
-### **Languages**
-🐍 Python  
-🧮 SQL  
-📊 B.I.
+### 🏠 [Valora: house prices with explainable AI](https://github.com/MarcoBispo97/portifolio_agent_ai_houses_prices)
 
-### **Machine Learning & Data**
-📦 Pandas • Sklearn • Seaborn • Scipy  
-🧠 ML Models • Statistical Modeling • Forecasting  
-🗺️ Geospatial Analysis • EDA • Feature Engineering  
+An AI agent that prices a house by calling a machine learning model, never by guessing, and explains in the chat what pushes the price up or down.
 
-### **Cloud & MLOps**
-☁️ AWS (Athena, Glue, S3)  
-⚡ Azure DevOps • CI/CD • Databricks • PySpark  
-📦 • Pipelines • Automations  
+`CatBoost` `SHAP` `LLM tool calling (Groq)` `PCA + K-Means` `DuckDB` `Streamlit`
 
-### **Other Tools**
-📘 Confluence • Jira • Slack  
-📊 Power BI • Streamlit  
-🛠️ Git • VSCode • Jupyter  
+**[▶ Open the live app](https://valora-ia.streamlit.app/)** · English and Portuguese
 
----
+### 📈 [MLflow Tracker](https://github.com/MarcoBispo97/mlflow-tracker)
 
-## 📂 Featured Projects
+Trains scikit-learn models and saves everything about each one to MLflow: parameters, metrics, charts, learning curves and SHAP. It skips duplicate models and compares the top 5 automatically.
 
-🔹 **📊 Predictive Modeling & ML Pipelines**  
-Propensity models, regression, classification, exploratory data analysis.
+`MLflow` `scikit-learn` `SHAP` `pytest` `GitHub Actions`
 
-🔹 **🗺️ Geospatial Analysis for Agribusiness**  
-Mapping, PCA, PACF, ADF, KPSS, time series, anomaly detection.
+**[▶ Watch the demo](https://youtu.be/Bcjx2OwfBaI)**
 
-🔹 **🤖 Python Automation & RPA**  
-Scraping, selenium, pyautogui, ETLs, data validation flows.
+### 🔍 [Fraud detection with Isolation Forest](https://github.com/MarcoBispo97/isolation_forest)
 
-🔹 **⚙️ Industry 4.0 Analytics**  
-OEE, industrial big data, dashboards, manufacturing systems integration.
+End-to-end example on credit card transactions: an unsupervised Isolation Forest finds the anomalies, and a Random Forest helps explain which variables matter.
 
----
+`scikit-learn` `Anomaly detection` `Explainability`
 
+## Tech stack
 
-[![](https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/main/profile-summary-card-output/dracula/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/main/profile-summary-card-output/dracula/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/main/profile-summary-card-output/dracula/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/main/profile-summary-card-output/dracula/3-stats.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/main/profile-summary-card-output/dracula/4-productive-time.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+**Languages and data**
 
-##
- 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?logo=apachespark&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?logo=duckdb&logoColor=black)
 
+**Machine learning and AI**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-FF0051)
+![LLM agents](https://img.shields.io/badge/LLM_agents-6E56CF)
+
+**Cloud and MLOps**
+
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?logo=mlflow&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-Athena_·_Glue_·_S3-FF9900)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+
+**Visualization and tools**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=white)
+
+## GitHub activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/output/github-contribution-grid-snake.svg">
+  <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/output/github-contribution-grid-snake.svg">
+</picture>
+
+<br><br>
+
+<img alt="Contributions in the last year" src="https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/main/profile-summary-card-output/dracula/0-profile-details.svg">
+
+<img alt="Top languages by repository" src="https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/main/profile-summary-card-output/dracula/1-repos-per-language.svg">
+<img alt="GitHub stats" src="https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/main/profile-summary-card-output/dracula/3-stats.svg">
+
+</div>
