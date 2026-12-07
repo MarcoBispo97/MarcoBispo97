@@ -92,9 +92,9 @@ End-to-end example on credit card transactions: an unsupervised Isolation Forest
 
 <br><br>
 
-<img alt="Contributions in the last year" src="https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/main/profile-summary-card-output/dracula/0-profile-details.svg">
+<img alt="Contributions in the last year" src="https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/main/profile-summary-card-output/react/0-profile-details.svg">
 
-<img alt="Top languages by repository" src="https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/main/profile-summary-card-output/dracula/1-repos-per-language.svg">
-<img alt="GitHub stats" src="https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/main/profile-summary-card-output/dracula/3-stats.svg">
+<img alt="Top languages by repository" src="https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/main/profile-summary-card-output/react/1-repos-per-language.svg">
+<img alt="GitHub stats" src="https://raw.githubusercontent.com/MarcoBispo97/MarcoBispo97/main/profile-summary-card-output/react/3-stats.svg">
 
 </div>

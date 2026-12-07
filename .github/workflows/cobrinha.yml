@@ -22,8 +22,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#e07b00&color_dots=#ebedf0,#bfe9ff,#7fd3ff,#20beff,#0b7fb3
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#ffb020&color_dots=#161b22,#0b3a55,#0f6490,#1793cc,#20beff
       - name: Add weekday, month and day labels
         run: python3 .github/scripts/legenda.py dist/*.svg
       - uses: crazy-max/ghaction-github-pages@v5
