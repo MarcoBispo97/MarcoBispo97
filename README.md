@@ -10,7 +10,6 @@ I build machine learning pipelines, intelligent automations and statistical mode
 <a href="https://www.linkedin.com/in/marco-bispo-b66274150"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge"></a>
 <a href="mailto:marcobispo97@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 <a href="https://api.whatsapp.com/send?phone=5512988881997&text=Hi%20Marco%2C%20I%20found%20you%20on%20GitHub!"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
-<a href="https://instagram.com/marco_bispo"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
 
 </div>
 
@@ -28,7 +27,9 @@ I build machine learning pipelines, intelligent automations and statistical mode
 
 A CNN I trained from scratch reads digits and upper and lower case letters while you draw, and shows its layers firing. It runs in plain JavaScript in the browser, with no server. In Portuguese mode it also reads ç and accented letters, for 86 classes in all.
 
-`PyTorch` `EMNIST` `int8 quantization` `Web Workers` `Canvas`: 90% test accuracy, 343 KB model
+`PyTorch` `EMNIST` `int8 quantization` `Web Workers` `Canvas`
+
+90.3% test accuracy on all 86 classes (87.0% on the 62 English ones) · 98.5% with the top 3 guesses · 343 KB model
 
 **[▶ Try it live](https://marcoantoniobispo.github.io/#en)** · [End-to-end notebook](https://github.com/marcoantoniobispo/marcoantoniobispo.github.io/blob/main/ml/handwriting_pt.ipynb) · [Inference engine](https://github.com/marcoantoniobispo/marcoantoniobispo.github.io/blob/main/demo/infer.js)
 
