@@ -6,6 +6,7 @@
 
 I build machine learning pipelines, intelligent automations and statistical models, from exploratory analysis to production.
 
+<a href="https://marcoantoniobispo.github.io/#en"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1F5FD1?style=for-the-badge"></a>
 <a href="https://www.linkedin.com/in/marco-bispo-b66274150"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge"></a>
 <a href="mailto:marcobispo97@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 <a href="https://api.whatsapp.com/send?phone=5512988881997&text=Hi%20Marco%2C%20I%20found%20you%20on%20GitHub!"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
@@ -20,6 +21,16 @@ I build machine learning pipelines, intelligent automations and statistical mode
 - 📐 Background in **Electrical Engineering and Mathematics**
 - 🌎 Used to working with global teams and agile methodologies
 - 🗺️ Also worked on geospatial and time series analysis for agribusiness, Python automation (RPA) and Industry 4.0 analytics
+
+## Live demo: handwriting recognition in the browser
+
+<a href="https://marcoantoniobispo.github.io/#en"><img src="assets/handwriting-demo.gif" width="720" alt="Drawing A, 7, B and g on a board: a neural network running in the browser reads each character and its layers light up"></a>
+
+A CNN I trained from scratch reads digits and upper and lower case letters while you draw, and shows its layers firing. It runs in plain JavaScript in the browser, with no server. In Portuguese mode it also reads ç and accented letters, for 86 classes in all.
+
+`PyTorch` `EMNIST` `int8 quantization` `Web Workers` `Canvas`: 90% test accuracy, 343 KB model
+
+**[▶ Try it live](https://marcoantoniobispo.github.io/#en)** · [End-to-end notebook](https://github.com/marcoantoniobispo/marcoantoniobispo.github.io/blob/main/ml/handwriting_pt.ipynb) · [Inference engine](https://github.com/marcoantoniobispo/marcoantoniobispo.github.io/blob/main/demo/infer.js)
 
 ## Featured projects
 
